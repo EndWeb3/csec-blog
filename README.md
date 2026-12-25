@@ -6,7 +6,7 @@ A multi-page React blog built for the CSEC Dev Bootcamp (Session 4: Hooks, Routi
 
 ## Live Demo
 
-(add your Vercel link here)
+https://csec-blog.vercel.app
 
 ## Features
 
